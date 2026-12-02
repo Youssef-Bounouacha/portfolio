@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Youssef Bounouacha",
-  role: "Frontend Engineer",
+  role: "Full-Stack Software Engineer",
   yearsExperience: "4+",
 
   contactEmail: "bnyoussef00@gmail.com",
@@ -20,8 +20,8 @@ export const siteConfig = {
         fr: "Sep 2024 — Présent",
       },
       detail: {
-        en: "Building a library of reusable custom D3 (SVG) widgets that extend Fusion AI Analytics Studio beyond its native charts, for multiple clients rather than one use case, plugged in through typed configuration, manifest metadata, and Module Federation. Previously Frontend Engineer, then Frontend Lead on Connected Workers, a digital factory platform in Tangier and Kenitra: owned the frontend in a 17-person team, replacing paper handoffs with one app shared by the plant floor and the office. Led 6 developers with ready-to-use components on a current Next.js stack, and shipped a React Flow workflow editor plus responsive interfaces for desktop and factory tablets.",
-        fr: "Bibliothèque de widgets D3 (SVG) réutilisables qui étendent Fusion AI Analytics Studio au-delà de ses graphiques natifs, conçue pour plusieurs clients, branchée via une configuration typée, des métadonnées de manifest et Module Federation. Auparavant Frontend Engineer, puis Frontend Lead sur Connected Workers, plateforme d’usine digitale à Tanger et Kénitra : frontend au sein d’une équipe de 17 personnes, en remplaçant les passages papier par une application partagée entre l’atelier et le bureau. Lead de 6 développeurs avec des composants prêts à l’emploi sur une stack Next.js à jour, éditeur de workflows React Flow, et interfaces desktop et tablettes d’usine.",
+        en: "Building new product solutions on Fusion AI, an AI-powered low-code platform for data-driven business apps and dashboards under a shared login and workspace. The work is a React and TypeScript micro-frontend architecture with Vite and Module Federation, plus Node.js, Express.js, and MongoDB for features and data persistence. Reusable D3.js widgets extend Analytics Studio’s native charts across client dashboards, integrated through typed configurations and plugin manifests without changing the core charting system. Previously Frontend Engineer, then Frontend Lead on Connected Workers, a digital factory platform in Tangier and Kenitra: owned frontend delivery in a 17-person team, replacing paper handoffs with one app shared by the factory floor and the office. Led 6 developers, and shipped reusable Next.js components, a React Flow workflow editor, and responsive interfaces for desktop and factory tablets.",
+        fr: "Nouvelles solutions produit sur Fusion AI, plateforme low-code propulsée par l’IA pour concevoir, automatiser et publier des applications métier et des tableaux de bord sous un même login. Architecture micro-frontend React et TypeScript avec Vite et Module Federation, et backend Node.js, Express.js et MongoDB pour les fonctionnalités et la persistance. Widgets D3.js réutilisables qui étendent les graphiques natifs d’Analytics Studio, intégrés via des configurations typées et des manifests de plugins sans modifier le système de graphiques. Auparavant Frontend Engineer, puis Frontend Lead sur Connected Workers, plateforme d’usine digitale à Tanger et Kénitra : frontend au sein d’une équipe de 17 personnes, en remplaçant les passages papier par une application partagée entre l’atelier et le bureau. Lead de 6 développeurs, composants Next.js réutilisables, éditeur de workflows React Flow, et interfaces desktop et tablettes d’usine.",
       },
     },
     {
@@ -35,8 +35,8 @@ export const siteConfig = {
         fr: "Avr 2026 — Présent",
       },
       detail: {
-        en: "Independent production multi-tenant construction SaaS, live with 2 paying clients, shipped alongside full-time work. One record replaced a separate spreadsheet per topic, so cash flow and what is still owed stay visible without recalculating across files, and invoices and financial statements download from those live figures. A Claude API Excel/CSV import maps each client’s spreadsheet columns to the data model, with mapping confirmation and a preview before anything is saved. PostgreSQL row-level security, role-based permissions, and English, French, and Arabic with RTL.",
-        fr: "SaaS BTP multi-tenant indépendant, en production chez 2 clients payants, livré en parallèle du temps plein. Un enregistrement remplace un tableur par sujet, pour que la trésorerie et le reste dû restent visibles sans recalculer d’un fichier à l’autre, et les factures et états financiers se téléchargent depuis ces chiffres. Un import Excel/CSV via l’API Claude mappe les colonnes des tableurs clients vers le modèle de données, avec confirmation du mapping et un aperçu avant enregistrement. Row Level Security PostgreSQL, permissions par rôle, et interfaces anglais, français et arabe avec RTL.",
+        en: "Independent production multi-tenant construction SaaS, live with 2 paying clients, shipped alongside full-time work. Replaced fragmented spreadsheets with centralized cash flow and outstanding payment tracking, and automated invoice and financial statement generation from that live data. A Claude API Excel/CSV import maps each client’s spreadsheet columns to the data model, with mapping confirmation and a preview before anything is saved. PostgreSQL row-level security, role-based permissions, and English, French, and Arabic with RTL.",
+        fr: "SaaS BTP multi-tenant indépendant, en production chez 2 clients payants, livré en parallèle du temps plein. Les tableurs dispersés sont remplacés par un suivi centralisé de la trésorerie et des paiements restants, et les factures et états financiers sont générés depuis ces données à jour. Un import Excel/CSV via l’API Claude mappe les colonnes des tableurs clients vers le modèle de données, avec confirmation du mapping et un aperçu avant enregistrement. Row Level Security PostgreSQL, permissions par rôle, et interfaces anglais, français et arabe avec RTL.",
       },
     },
     {
@@ -105,9 +105,9 @@ export const siteConfig = {
   demoCompany: "Atlas Builders",
 
   seo: {
-    title: "Youssef Bounouacha — Frontend Engineer",
+    title: "Youssef Bounouacha — Full-Stack Software Engineer",
     description:
-      "Frontend Engineer with 4+ years building production React and Next.js applications for industrial operations, insurance, and SaaS. Led frontend architecture and a team of 6, shipped a multi-tenant SaaS, and integrated LLM APIs.",
+      "Full-Stack Software Engineer with 4+ years building production web applications across AI-powered SaaS, industrial operations, and insurance. Micro-frontend architecture, Node.js backends, a team of 6, and LLM API integration.",
     url: "https://portfolio-youssef-bounouacha.vercel.app",
   },
 } as const;

@@ -47,6 +47,8 @@ export const skillCategories: {
     id: "backend",
     items: [
       "Node.js",
+      "Express.js",
+      "MongoDB",
       "Laravel (PHP)",
       "REST APIs",
       "MySQL",
@@ -72,6 +74,9 @@ export const skillCategories: {
   {
     id: "architecture",
     items: [
+      "Micro-frontends",
+      "Vite",
+      "Plugin architecture",
       "Frontend Architecture",
       "Design Systems",
       "Reusable Component Design",
@@ -86,7 +91,7 @@ export const skillCategories: {
   },
   {
     id: "visualization",
-    items: ["React Flow", "D3"],
+    items: ["React Flow", "D3.js"],
   },
   {
     id: "quality",
